@@ -17,4 +17,4 @@ To evaluate the Cynbit website and identify bugs, functional issues, UI defects,
 Divyasri
 
 ## Project Status
-Completed
+Testing Completed
